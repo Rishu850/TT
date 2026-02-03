@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Aakash 💘</title>
+<style>
+    body {
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: Arial, sans-serif;
+    }
+    .box {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    h1 {
+        color: #ff4d6d;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin: 10px;
+    }
+    #yes {
+        background-color: #ff4d6d;
+        color: white;
+    }
+    #no {
+        background-color: #ccc;
+        position: absolute;
+    }
+</style>
+</head>
+
+<body>
+<div class="box" id="questionBox">
+    <h1>Aakash 💖</h1>
+    <h2>Will you be my Valentine?</h2>
+    <button id="yes" onclick="yesClicked()">Yes</button>
+    <button id="no" onmouseover="moveNo()">No</button>
+</div>
+
+<script>
+    function moveNo() {
+        const noBtn = document.getElementById("no");
+        const x = Math.random() * (window.innerWidth - 100);
+        const y = Math.random() * (window.innerHeight - 50);
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+    }
+
+    function yesClicked() {
+        document.body.innerHTML = `
+            <div style="
+                height:100vh;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+                font-family:Arial;
+                text-align:center;">
+                <h1 style="color:#fff;font-size:40px;">
+                    💖 Best Decision Ever 💖<br>
+                    Happy Valentine’s Day, Aakash 😍
+                </h1>
+            </div>
+        `;
+    }
+</script>
+</body>
+</html>
